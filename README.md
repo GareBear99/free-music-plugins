@@ -125,6 +125,7 @@ EQ
 - [QRange](https://www.kvraudio.com/product/qrange-by-lkjb) - 12-band IIR linear phase EQ. _VST3/VST2 (Mac, Win) / AU (Mac)_
 - [TDR VOS SlickEQ](https://www.tokyodawn.net/tdr-vos-slickeq/) - 3-band mixing/mastering EQ with four saturation models. _VST3/VST2/AAX (Mac, Win) / AU (Mac)_
 - [TDR Nova](https://www.tokyodawn.net/tdr-nova/) - Parallel dynamic EQ. _VST3/VST2/AAX (Mac, Win) / AU (Mac)_
+- :star: [FreeEQ8](https://github.com/GareBear99/FreeEQ8) - Open-source 8-band parametric EQ with linear phase, dynamic EQ, match EQ, M/S processing, per-band drive, oversampling, and band linking. _VST3 (Mac, Win, Linux) / AU (Mac) / Standalone_
 
 Compressors / Limiters
 ----------------------
